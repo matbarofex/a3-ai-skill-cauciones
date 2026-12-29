@@ -18,8 +18,10 @@ POST /AuthToken/AuthToken
 
 | Parámetro | Ubicación | Tipo | Req |
 |-----------|-----------|------|-----|
-| nombreUsuario | query o body | string | sí |
-| password | query o body | string | sí |
+| nombreUsuario | body | string | sí |
+| password | body | string | sí |
+
+Solo `POST` con credenciales en el body JSON. No enviar `nombreUsuario`/`password` por query.
 
 ---
 

@@ -55,7 +55,7 @@ Horarios y throttling: [buenas-practicas.md](references/buenas-practicas.md). HT
 
 ## Autenticación
 
-`POST /AuthToken/AuthToken` — body `{ "nombreUsuario", "password" }`. Header `Authorization: <token>` (24 h). **Recomendado: 1 solicitud de token por día** (el token dura 24 h).
+`POST /AuthToken/AuthToken` — body JSON `{ "nombreUsuario", "password" }` (única forma; no query). Header `Authorization: <token>` (24 h). **Recomendado: 1 solicitud de token por día** (el token dura 24 h).
 
 ## Constantes Cauciones
 

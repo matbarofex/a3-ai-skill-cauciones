@@ -8,6 +8,10 @@ Referencias de versión (fuente de verdad):
 
 ## [Unreleased]
 
+### Changed
+
+- AuthToken: solo `POST` con credenciales en body; se elimina la opción de enviar `nombreUsuario`/`password` por query
+
 ## [1.1.0] - 2026-06-29
 
 ### Changed
